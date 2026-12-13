@@ -1,0 +1,5 @@
+# Keep the line endings the release was built from (LF) in every clone.
+* text=auto eol=lf
+*.png binary
+*.zip binary
+*.dll binary

@@ -1,0 +1,18 @@
+# Build output and the local compiler
+/build/
+/tools/
+*.exe
+*.dll
+*.pdb
+zig-cache/
+.zig-cache/
+
+# Private development material: game captures and dumps, the private log, local media and editor state
+/evidence/
+/project.md
+/Media/
+/.claude/
+/.vscode/
+/nexus/
+*.wpix
+*.csv
