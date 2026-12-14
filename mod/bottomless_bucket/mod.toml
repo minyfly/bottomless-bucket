@@ -1,11 +1,8 @@
 name = "Bottomless Bucket"
-version = "1.0.0"
+version = "1.0.1"
 author = "minyfly"
 description = "Keeps the large loader's bucket topped up while it pours, so one scoop keeps pouring."
 loader = "2.4.0"
-# Builds tested live. The mod finds the game addresses it needs at load and turns off only the refill if one is
-# missing, so on other builds loader 2.4.0+ loads it on trial.
-game = ["5c25db8fe242"]
 needs = ["bottomless_bucket.dll"]
 events = ["tick"]
 

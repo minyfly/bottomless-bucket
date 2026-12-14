@@ -2,20 +2,20 @@
 
 A code mod for Dirt Town. With it on, the large loader's bucket refills while you pour, so one scoop keeps pouring. New gravel appears deep inside the load, not on top, and lands with normal physics. Turn it off and the bucket drains normally.
 
-By minyfly. Current version: **1.0.0**.
+By minyfly. Current version: **1.0.1**.
 
 ## Requirements
 
 - Windows 10 or newer.
 - [Dirt Town Mod Loader](https://github.com/veilednet/DirtTownModLoader) 2.4.0 or newer (also on Nexus as mod 87), installed as `version.dll` beside `dirttown.exe`.
-- Tested on Dirt Town 0.2.0, game build `5c25db8fe242` (Steam build 27290801). The mod finds the game addresses it needs at start-up instead of hard-coding them. On a build it doesn't list, loader 2.4.0 to 3.x runs it on trial; loader 4.0.0 and newer waits for a version of the mod that lists that build. If something the refill needs is missing, only the refill turns off and the log says why.
+- Tested on Dirt Town 0.2.0, game builds `5c25db8fe242` (Steam build 27290801) and `25c710534b58` (Steam build 27366926, the December 13, 2026 update; needs loader 4.0.1 or newer). The mod finds the game addresses it needs at start-up instead of hard-coding them. It isn't tied to those builds: it runs on any game build your loader supports, so after a game update you only need a loader that knows the new build. If something the refill needs is missing, only the refill turns off and the log says why.
 - Single player only. The mod switches itself off in multiplayer sessions.
 
 ## Install
 
 1. Download `bottomless_bucket-<version>.zip` from [Releases](../../releases/latest).
 2. Unzip it into the Dirt Town folder (the one with `dirttown.exe`), so you get `mods/bottomless_bucket/`. Or drop the zip into the `mods` folder as it is.
-3. Start the game. `mods/modloader.log` should show `bottomless_bucket: ready: mod=1.0.0`.
+3. Start the game. `mods/modloader.log` should show `bottomless_bucket: ready: mod=1.0.1`.
 
 To remove it, delete `mods/bottomless_bucket` (or the zip). To park it, put `_` in front of its name.
 

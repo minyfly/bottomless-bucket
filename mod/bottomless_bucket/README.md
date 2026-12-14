@@ -1,4 +1,4 @@
-# Bottomless Bucket 1.0.0
+# Bottomless Bucket 1.0.1
 
 A code mod for Dirt Town. With the mod on, the large loader's bucket refills while you pour, so one scoop keeps pouring. Turn it off and the bucket drains normally.
 
@@ -6,12 +6,12 @@ A code mod for Dirt Town. With the mod on, the large loader's bucket refills whi
 
 - Dirt Town Mod Loader 2.4.0 or newer (Nexus mod 87), installed as `version.dll` beside `dirttown.exe`.
 - Windows 10 or newer.
-- Tested on Dirt Town 0.2.0, game ID `5c25db8fe242` (Steam build 27290801). The mod finds what it needs in the game itself at start-up. On a build it doesn't list, loader 2.4.0 to 3.x runs it on trial; loader 4.0.0 and newer waits for a version of the mod that lists that build. If something it needs is missing, only the refill turns off; the toggle and card still work.
+- Tested on Dirt Town 0.2.0, game IDs `5c25db8fe242` (Steam build 27290801) and `25c710534b58` (Steam build 27366926, the December 13, 2026 update; needs loader 4.0.1 or newer). The mod finds what it needs in the game itself at start-up. It isn't tied to those builds: it runs on any game build your loader supports, so after a game update you only need a loader that knows the new build. If something it needs is missing, only the refill turns off; the toggle and card still work.
 - Single player only. The mod switches itself off in multiplayer sessions.
 
 ## Install
 
-Unzip so that `mods/bottomless_bucket/` sits beside `dirttown.exe`, or drop the zip into the `mods` folder as it is. Start the game and check `mods/modloader.log` for `bottomless_bucket: ready: mod=1.0.0`.
+Unzip so that `mods/bottomless_bucket/` sits beside `dirttown.exe`, or drop the zip into the `mods` folder as it is. Start the game and check `mods/modloader.log` for `bottomless_bucket: ready: mod=1.0.1`.
 
 To remove the mod, delete `mods/bottomless_bucket` (or the zip). To park it without deleting, put `_` in front of its name. Your settings file is left in `mod_configs`.
 
@@ -73,6 +73,7 @@ Updating from an older version? Settings the mod no longer uses, such as `develo
 
 ## Changelog
 
+- **1.0.1:** Runs on the December 13, 2026 game update (game ID `25c710534b58`, Steam build 27366926), which needs Dirt Town Mod Loader 4.0.1 or newer. The mod is no longer pinned to particular game builds: it runs on any build the loader supports. If a future update moves something it can't find, only the refill turns off and the log says why. The refill itself is unchanged.
 - **1.0.0:** First public release. The same mod as 0.6.6, renumbered.
 - **0.6.6:** Tidies your settings file. Rows for settings that older versions had and this one no longer reads (for example `developer card` and `toggle developer card`, which looked like they did something) are removed when the game starts, with the note above each one. Notes above the current settings that still describe an older version (such as "1-128" for `grains per batch`) are rewritten to match this one. Your values are never changed.
 - **0.6.5:** Only runs while you drive a large loader. Getting out pauses it, getting back in resumes it if you left it on, and the button does nothing outside a loader, where D-pad Down keeps its own jobs.

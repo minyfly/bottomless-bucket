@@ -8,7 +8,7 @@
 #include <string.h>
 
 static const char mod_id[] = "bottomless_bucket";
-static const char mod_version[] = "1.0.0";
+static const char mod_version[] = "1.0.1";
 static const char toggle_setting[] = "toggle bottomless bucket";
 static const char pad_setting[] = "controller toggle";
 static const char developer_setting[] = "developer mode";
